@@ -1,1 +1,1 @@
-
+Made a minimal website to view/register for all events happening in a college, including an option for organizers to add their own event, in Python and using Github Copilot for the WebRecon hackathon hosted at BMSCE.
